@@ -2,11 +2,11 @@
 
 [![make.fun · u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29) [![rank](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/syarifuddin14okt-svg/make-fun-phone-dies-01/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/leaderboard) [![reward](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/syarifuddin14okt-svg/make-fun-phone-dies-01/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 
-> At 1% I whispered 'stay with me,' and my phone spent its last strength asking if I wanted Battery Saver on.
+> At 1% I whispered 'stay with me,' and it used its dying breath to ask if now was a good time for Battery Saver.
 
 ## Why this line
 
-Everyone has done the deathbed whisper to a phone at 1%. The turn is what the phone does with its final strength: not the goodbye text, not one last scroll, but the Battery Saver popup — the offer to save the battery, arriving at the exact moment there is nothing left to save. It is warm rather than mocking, the detail is instantly recognisable, and the line lands in one breath with the unanswered question still hanging as the screen goes dark.
+Everyone has done the deathbed whisper to a phone at 1%. The turn is what the phone does with its dying breath: not a goodbye, but a politely timed question — is *now* a good time for Battery Saver, at the exact moment there is nothing left to save? The whisper and the dying breath mirror each other, the bureaucratic calm against the emergency is the joke, and ending on "Battery Saver" itself lets the punch land clean as the screen goes dark.
 
 ## Run
 
